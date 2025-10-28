@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+
+.review-slide {
+  transition: all 0.3s ease-in-out;
+  width: 280px;  
+  height: 320px; 
+  opacity: 0.6;
+  transform: scale(1);
+}
+
+.review-swiper .swiper-slide-active.review-slide {
+  width: 330px;  
+  height: 370px; 
+  opacity: 1;
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  z-index: 1;
+  border-radius: 20px;
+}
